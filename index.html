@@ -1,22 +1,119 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
+
+    <title>Pradeep S | Full Stack Technologies</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+            color: #243044;
+        }
+
+        header {
+            background: #173b67;
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 15px;
+        }
+
+        .project {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #00000012;
+        }
+
+        .project h2 {
+            color: #173b67;
+        }
+
+        .project a {
+            display: inline-block;
+            background: #245486;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        .project a:hover {
+            background: #173b67;
+        }
+
+        footer {
+            background: #173b67;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hello World!</h1>
+    <header>
+        <h1>Welcome to My Learning Portfolio</h1>
+        <p>Pradeep S | Full Stack Technologies</p>
+        <p>My Projects and Daily Learning Activities</p>
+    </header>
 
-    <h2>Welcome to my first website</h2>
+    <main>
 
-    <p>My name is Pradeep S.</p>
+        <h2>My Projects</h2>
 
-    <p>I am learning Full Stack Development.</p>
+        <div class="project">
+            <h2>P1 - Environment Setup</h2>
+            <p>
+                Installation and configuration of development
+                tools, GitHub repository creation and my first
+                Hello World webpage.
+            </p>
 
-    <p>This is my first GitHub Pages project.</p>
+            <a href="./Environment-setup/">
+                View P1 Project
+            </a>
+        </div>
+
+        <div class="project">
+            <h2>P2 - Portfolio Structure</h2>
+            <p>
+                Building a personal portfolio using semantic
+                HTML elements, lists, tables, forms and CSS.
+            </p>
+
+            <a href="./Portfolio-structure/">
+                View P2 Project
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Pradeep S</p>
+        <p>Learning | Building | Improving</p>
+    </footer>
 
 </body>
 </html>
