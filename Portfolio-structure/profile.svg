@@ -1,0 +1,17 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200">
+
+    <title>Profile Illustration</title>
+    <desc>A simple illustration of a person's profile.</desc>
+
+    <circle cx="100" cy="100" r="100" fill="#e8f1fb"/>
+
+    <circle cx="100" cy="70" r="38" fill="#6d91bb"/>
+
+    <path d="M30 190
+             C35 140 65 120 100 120
+             C135 120 165 140 170 190"
+          fill="#173b67"/>
+
+</svg>
