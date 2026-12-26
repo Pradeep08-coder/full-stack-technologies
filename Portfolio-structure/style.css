@@ -143,3 +143,33 @@ footer a {
         font-size: 13px;
     }
 }
+
+/* P4 - Dark Mode */
+
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #f5f5f5;
+}
+
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode section,
+body.dark-mode .project-card {
+    background-color: #1e293b;
+    color: #f5f5f5;
+}
+
+body.dark-mode a {
+    color: #93c5fd;
+}
+
+#darkModeToggle {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
