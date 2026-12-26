@@ -1,4 +1,14 @@
+/* P3 - CSS Variables */
 
+:root {
+    --primary-color: #173b67;
+    --secondary-color: #2563eb;
+    --background-color: #f4f7fb;
+    --text-color: #222222;
+    --white-color: #ffffff;
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --border-radius: 12px;
+}
 * {
     box-sizing: border-box;
 }
