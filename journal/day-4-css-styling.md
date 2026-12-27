@@ -2,7 +2,7 @@
 
 title: "Day 4 - CSS Styling and Responsive Web Design"
 date: 2026-12-27
-tags: [css, responsive-design, flexbox, grid, media-queries, web-design]
+tags: [css, responsive-design, flexbox, grid, media-queries]
 
 Day 4 - CSS Styling and Responsive Web Design
 
@@ -53,7 +53,7 @@ The following tasks were performed:
 
 6. Problems Faced and Solutions
 
-Problems| Solutions
+Problems Faced| Solutions
 Elements were not properly aligned| Used Flexbox
 Project cards were not arranged correctly| Used CSS Grid
 Website layout was unsuitable for mobile screens| Added media queries
@@ -67,10 +67,11 @@ Navigation did not fit mobile screens| Adjusted the layout for smaller screens
 - Checked navigation alignment.
 - Verified project card layouts.
 - Tested hover effects.
+- Checked mobile responsiveness.
 
 8. Outcome
 
-Successfully worked on improving my personal portfolio website using CSS. Learned how to create attractive layouts and make webpages responsive for desktop and mobile devices.
+Successfully improved my personal portfolio website using CSS. Learned how to create attractive layouts and make webpages responsive for desktop and mobile devices.
 
 9. Homework
 
@@ -83,5 +84,3 @@ Successfully worked on improving my personal portfolio website using CSS. Learne
 10. Conclusion
 
 Today, I learned how CSS transforms a basic HTML webpage into an attractive and responsive website. I gained practical experience with Flexbox, Grid, CSS variables, hover effects, and media queries.
-
-Day 4 completed – CSS Styling and Responsive Web Design.
