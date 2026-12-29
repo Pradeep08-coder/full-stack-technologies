@@ -93,5 +93,3 @@ Successfully developed an interactive student registration form using HTML, CSS 
 ## 11. Conclusion
 
 Today, I learned how JavaScript events make webpages interactive and how form validation helps check user input before submission. I gained practical experience using event listeners, preventDefault(), DOM manipulation and validation techniques.
-
-Day 6 completed - JavaScript Events and Form Validation.
