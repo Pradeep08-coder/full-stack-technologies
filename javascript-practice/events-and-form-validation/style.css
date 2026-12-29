@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+.site-header {
+    background: #172554;
+    color: #fff;
+    text-align: center;
+    padding: 30px 16px;
+}
+
+.site-header h1 {
+    margin-bottom: 6px;
+    font-size: 28px;
+}
+
+.container {
+    width: min(92%, 680px);
+    margin: 32px auto;
+}
+
+.form-card,
+.event-card {
+    background: #fff;
+    padding: 26px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(23, 37, 84, 0.08);
+}
+
+h2 {
+    color: #1e40af;
+    margin-bottom: 8px;
+}
+
+.intro,
+.hint {
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+input.invalid {
+    border-color: #dc2626;
+}
+
+.error {
+    display: block;
+    min-height: 18px;
+    color: #dc2626;
+    font-size: 13px;
+}
+
+button {
+    border: 0;
+    border-radius: 7px;
+    padding: 11px 18px;
+    margin: 8px 8px 0 0;
+    background: #2563eb;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+.reset-button {
+    background: #64748b;
+}
+
+.reset-button:hover {
+    background: #475569;
+}
+
+.form-message {
+    margin-top: 14px;
+    font-weight: 600;
+}
+
+.form-message.success {
+    color: #15803d;
+}
+
+.form-message.failure {
+    color: #dc2626;
+}
+
+footer {
+    background: #172554;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 520px) {
+    .site-header h1 {
+        font-size: 23px;
+    }
+
+    .form-card,
+    .event-card {
+        padding: 19px;
+    }
+
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
