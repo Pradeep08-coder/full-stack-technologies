@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day 6 JavaScript events and form validation practice">
+    <title>Events and Form Validation | Day 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Events and Form Validation</h1>
+        <p>Day 6 - JavaScript Practice</p>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <h2>Student Registration Form</h2>
+            <p class="intro">Enter your details. JavaScript will validate the form before submission.</p>
+
+            <form id="registrationForm" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name">
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password">
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" autocomplete="new-password">
+                    <small class="error" id="confirmPasswordError"></small>
+                </div>
+
+                <button type="submit">Register</button>
+                <button type="reset" class="reset-button">Clear Form</button>
+                <p id="formMessage" class="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="event-card">
+            <h2>Event Listener Demonstration</h2>
+            <p id="eventText">Move your pointer over the button or click it.</p>
+            <button type="button" id="eventButton">Try an Event</button>
+            <p class="hint">This demonstrates click, mouseover and keydown events.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Full Stack Technologies | JavaScript Practice - Day 6</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
