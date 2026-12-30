@@ -1,14 +1,12 @@
  📚 Full Stack Technology – Learning Journal
 
-About This Journal
+## About This Journal
 
 Welcome to my Full Stack Technology Learning Journal!
 
-This folder contains my daily learning records, practical assignments, project documentation, challenges faced, solutions implemented, and learning outcomes throughout my Full Stack Technology learning journey.
+This folder contains daily learning records, practical assignments, project documentation, challenges faced, solutions implemented, and learning outcomes throughout my full-stack technology learning journey.
 
-The main objective is to develop practical programming skills, understand web technologies, and build real-world applications step by step.
-
-🎯 Learning Objectives
+## Learning Objectives
 
 - Understand web development fundamentals.
 - Learn HTML, CSS and JavaScript.
@@ -18,49 +16,33 @@ The main objective is to develop practical programming skills, understand web te
 - Develop practical projects.
 - Maintain and manage code using Git and GitHub.
 
-🛠️ Technologies and Tools
+## Daily Journal Index
 
-- HTML5
-- CSS3
-- JavaScript
-- Node.js
-- Express.js
-- Angular
-- React.js
+| Day | Journal |
+|---|---|
+| Day 1 | [How the Web Works](./day-1-how-the-web-works.md) |
+| Day 2 | [Portfolio Structure in Semantic HTML](./day-2-portfolio-structure.md) |
+| Day 3 | [JavaScript Fundamentals](./day-3-javascript-fundamentals.md) |
+| Day 4 | [CSS Styling and Responsive Web Design](./day-4-css-styling.md) |
+| Day 5 | [JavaScript Functions, Array Methods and DOM](./day-5-javascript-functions-dom.md) |
+| Day 6 | [JavaScript Events and Form Validation](./day-6-javascript-events-and-form-validation.md) |
+| Day 7 | [Web Architecture, Web Servers and Backend Fundamentals](./day-7-web-architecture-servers-and-backend.md) |
+
+## Technologies and Tools
+
+- HTML5, CSS3 and JavaScript
+- Node.js and Express.js
+- Angular and React.js
 - MongoDB
 - Git and GitHub
 - Visual Studio Code
-- Chrome Developer Tools
+- Browser Developer Tools
 
-📖 Journal Documentation
+## Main Repository
 
-Each journal documents:
+[Full Stack Technologies on GitHub](https://github.com/Pradeep08-coder/full-stack-technologies)
 
-1. Aim of the assignment.
-2. Tasks performed.
-3. Technologies and tools used.
-4. Implementation steps.
-5. Code developed.
-6. Problems faced and solutions.
-7. Screenshots and testing evidence.
-8. Learning outcomes.
-9. Project links.
-
-💻 Main Repository
-
-GitHub Repository:
-
-https://github.com/Pradeep08-coder/full-stack-technologies
-
-Live Portfolio:
-
-https://pradeep08-coder.github.io/full-stack-technologies/Portfolio-structure/
-
-🚀 Learning Progress
-
-This journal folder will be continuously updated with new assignments, daily practical exercises, experiments, and project documentation.
-
-My goal is to progress from programming fundamentals to developing complete full-stack web applications.
+[View Portfolio](https://pradeep08-coder.github.io/full-stack-technologies/Portfolio-structure/)
 
 ---
 
