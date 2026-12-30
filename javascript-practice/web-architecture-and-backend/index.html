@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly interactive guide to browser architecture, web servers, APIs, MVC, middleware and full-stack stacks.">
+  <title>Web Architecture | Day 7</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav"><a class="brand" href="#home">Full Stack Lab</a><span>Day 07 · Web Fundamentals</span></nav>
+    <div class="hero-content" id="home">
+      <p class="eyebrow">UNDERSTANDING THE WEB</p>
+      <h1>How a Full-Stack Web Application Works</h1>
+      <p>Explore the browser, frontend, server, backend services, APIs and database in one interactive learning page.</p>
+      <a class="primary-link" href="#request-flow">Explore request flow ↓</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section" id="request-flow">
+      <p class="eyebrow">01 · CLIENT–SERVER ARCHITECTURE</p>
+      <h2>From browser to database and back</h2>
+      <p class="muted">A browser sends a request. The server processes it, may communicate with a database, and returns a response.</p>
+      <div class="flow" aria-label="Browser to frontend to backend to database and response">
+        <div class="flow-card"><span>01</span><strong>Browser</strong><small>User opens the page</small></div>
+        <b class="arrow">→</b>
+        <div class="flow-card"><span>02</span><strong>Frontend</strong><small>HTML · CSS · JavaScript</small></div>
+        <b class="arrow">→</b>
+        <div class="flow-card"><span>03</span><strong>Backend</strong><small>Routes · logic · middleware</small></div>
+        <b class="arrow">→</b>
+        <div class="flow-card"><span>04</span><strong>Database</strong><small>Stores application data</small></div>
+      </div>
+      <p class="note">The response travels back from the backend to the browser, where the interface can be updated.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">02 · FRONTEND AND BACKEND</p>
+      <h2>What does each part do?</h2>
+      <div class="two-column">
+        <article class="info-card"><h3>Frontend</h3><p>The part users see and interact with.</p><ul><li>HTML: page structure</li><li>CSS: presentation and layout</li><li>JavaScript: behaviour and interaction</li></ul></article>
+        <article class="info-card"><h3>Backend</h3><p>The server-side part that processes application work.</p><ul><li>Receives and validates requests</li><li>Runs business logic</li><li>Reads and writes database data</li><li>Returns responses, often as JSON</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">03 · DATA FORMATS</p>
+      <h2>XML and JSON</h2>
+      <p class="muted">Both formats represent structured data. JSON is commonly used by modern web APIs.</p>
+      <div class="switcher" role="group" aria-label="Choose data format">
+        <button class="format-button active" data-format="json" type="button">JSON example</button>
+        <button class="format-button" data-format="xml" type="button">XML example</button>
+      </div>
+      <pre class="code-panel"><code id="format-example"></code></pre>
+      <p class="note" id="format-description" aria-live="polite">JSON stores data as key-value pairs and arrays.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">04 · SERVER AND API</p>
+      <h2>Common HTTP methods</h2>
+      <div class="table-wrap"><table><thead><tr><th>Method</th><th>Purpose</th><th>Example</th></tr></thead><tbody>
+        <tr><td>GET</td><td>Read data</td><td>Get student list</td></tr>
+        <tr><td>POST</td><td>Create data</td><td>Add a student</td></tr>
+        <tr><td>PUT</td><td>Replace/update data</td><td>Update a student</td></tr>
+        <tr><td>DELETE</td><td>Remove data</td><td>Delete a student</td></tr>
+      </tbody></table></div>
+      <p class="note"><strong>API:</strong> An Application Programming Interface defines how software components communicate. A REST API commonly exposes resources through HTTP endpoints.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">05 · MVC AND MIDDLEWARE</p>
+      <h2>Organising backend code</h2>
+      <div class="three-column">
+        <article class="info-card"><h3>Model</h3><p>Manages application data and data-related rules.</p></article>
+        <article class="info-card"><h3>View</h3><p>Represents the user interface or presentation.</p></article>
+        <article class="info-card"><h3>Controller</h3><p>Handles input, coordinates work and selects a response.</p></article>
+      </div>
+      <h3 class="subheading">Middleware request pipeline</h3>
+      <div class="pipeline"><span>Incoming request</span><b>→</b><span>Logging / validation</span><b>→</b><span>Authentication</span><b>→</b><span>Route handler</span><b>→</b><span>Response</span></div>
+      <p class="muted">Middleware functions run during the request-response cycle. They can inspect or modify the request and response, end the response, or pass control to the next middleware.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">06 · FULL-STACK STACKS</p>
+      <h2>MEAN, MERN and LAMP</h2>
+      <div class="stack-grid">
+        <article class="stack-card"><h3>MEAN</h3><p><strong>M</strong>ongoDB · <strong>E</strong>xpress.js · <strong>A</strong>ngular · <strong>N</strong>ode.js</p></article>
+        <article class="stack-card"><h3>MERN</h3><p><strong>M</strong>ongoDB · <strong>E</strong>xpress.js · <strong>R</strong>eact · <strong>N</strong>ode.js</p></article>
+        <article class="stack-card"><h3>LAMP</h3><p><strong>L</strong>inux · <strong>A</strong>pache · <strong>M</strong>ySQL · <strong>P</strong>HP</p></article>
+      </div>
+      <p class="note">MEAN uses Angular for the frontend; MERN uses React. Both commonly use Node.js and Express.js on the backend and MongoDB for data storage.</p>
+    </section>
+
+    <section class="section quiz">
+      <p class="eyebrow">QUICK CHECK</p>
+      <h2>Test your understanding</h2>
+      <label for="quiz-answer">Which HTTP method is commonly used to retrieve data?</label>
+      <select id="quiz-answer"><option value="">Choose an answer</option><option>POST</option><option>GET</option><option>DELETE</option><option>PUT</option></select>
+      <button id="check-answer" class="primary-button" type="button">Check answer</button>
+      <p id="quiz-feedback" class="feedback" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>Day 7 · Web Architecture, Servers and Backend Fundamentals</p></footer>
+</body>
+</html>
