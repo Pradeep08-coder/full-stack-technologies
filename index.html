@@ -1,119 +1,302 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Pradeep S's full-stack technology learning portfolio, JavaScript practice exercises, and projects.">
     <title>Pradeep S | Full Stack Technologies</title>
-
     <style>
         * {
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: Arial, sans-serif;
             margin: 0;
-            background: #f0f4f8;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f3f6fb;
             color: #243044;
         }
 
         header {
-            background: #173b67;
-            color: white;
+            padding: 58px 20px 48px;
             text-align: center;
-            padding: 45px 15px;
+            color: #ffffff;
+            background: linear-gradient(135deg, #173b67, #245486);
         }
 
         header h1 {
-            margin-bottom: 10px;
+            margin: 0 0 8px;
+            font-size: clamp(2rem, 5vw, 3rem);
         }
 
-        main {
-            max-width: 850px;
-            margin: 35px auto;
-            padding: 15px;
+        header p {
+            margin: 6px 0;
         }
 
-        .project {
-            background: white;
-            padding: 25px;
-            margin: 20px 0;
-            border-radius: 10px;
-            box-shadow: 0 3px 10px #00000012;
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px 24px;
+            padding: 13px 16px;
+            background: #ffffff;
+            box-shadow: 0 2px 10px #15223812;
         }
 
-        .project h2 {
+        nav a {
             color: #173b67;
-        }
-
-        .project a {
-            display: inline-block;
-            background: #245486;
-            color: white;
-            padding: 12px 20px;
-            border-radius: 5px;
+            font-weight: 700;
             text-decoration: none;
         }
 
-        .project a:hover {
+        nav a:hover {
+            color: #2876bd;
+            text-decoration: underline;
+        }
+
+        main {
+            width: min(1100px, 92%);
+            margin: 34px auto 50px;
+        }
+
+        section {
+            margin: 0 0 42px;
+        }
+
+        .section-heading {
+            margin-bottom: 8px;
+            color: #173b67;
+            font-size: 1.8rem;
+        }
+
+        .section-intro {
+            margin-top: 0;
+            color: #526176;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 23px;
+            border: 1px solid #e1e8f0;
+            border-radius: 12px;
+            background: #ffffff;
+            box-shadow: 0 4px 14px #1522380d;
+        }
+
+        .card h3 {
+            margin: 0 0 8px;
+            color: #173b67;
+        }
+
+        .card p {
+            flex: 1;
+            margin: 0 0 18px;
+            color: #526176;
+        }
+
+        .tag {
+            display: inline-block;
+            margin-bottom: 12px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: #eaf2fb;
+            color: #245486;
+            font-size: 0.78rem;
+            font-weight: 700;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 6px;
+            background: #245486;
+            color: #ffffff;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .button:hover {
             background: #173b67;
+        }
+
+        .outline-button {
+            border: 1px solid #245486;
+            background: #ffffff;
+            color: #245486;
+        }
+
+        .outline-button:hover {
+            background: #eaf2fb;
+            color: #173b67;
+        }
+
+        .note {
+            padding: 18px 20px;
+            border-left: 4px solid #3978b8;
+            border-radius: 7px;
+            background: #eaf2fb;
+        }
+
+        .note p {
+            margin: 0;
         }
 
         footer {
-            background: #173b67;
-            color: white;
+            padding: 24px 16px;
             text-align: center;
-            padding: 20px;
+            background: #173b67;
+            color: #ffffff;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 42px 16px 35px;
+            }
+
+            nav {
+                gap: 8px 15px;
+            }
+
+            main {
+                width: min(100% - 28px, 1100px);
+                margin-top: 25px;
+            }
+
+            .card {
+                padding: 19px;
+            }
         }
     </style>
 </head>
-
 <body>
-
-    <header>
+    <header id="top">
         <h1>Welcome to My Learning Portfolio</h1>
-        <p>Pradeep S | Full Stack Technologies</p>
-        <p>My Projects and Daily Learning Activities</p>
+        <p><strong>Pradeep S</strong> | Full Stack Technologies</p>
+        <p>Learning step by step · Practising concepts · Building projects</p>
     </header>
 
+    <nav aria-label="Main navigation">
+        <a href="#javascript-practice">JavaScript Practice</a>
+        <a href="#projects">Projects</a>
+        <a href="#learning-path">Learning Path</a>
+        <a href="https://github.com/Pradeep08-coder/full-stack-technologies">GitHub Repository</a>
+    </nav>
+
     <main>
-
-        <h2>My Projects</h2>
-
-        <div class="project">
-            <h2>P1 - Environment Setup</h2>
-            <p>
-                Installation and configuration of development
-                tools, GitHub repository creation and my first
-                Hello World webpage.
+        <section id="javascript-practice">
+            <h2 class="section-heading">JavaScript Practice Hub</h2>
+            <p class="section-intro">
+                A central place to explore my JavaScript exercises, browser-based demonstrations,
+                Node.js programs and daily practice materials.
             </p>
 
-            <a href="./Environment-setup/">
-                View P1 Project
-            </a>
-        </div>
+            <div class="card-grid">
+                <article class="card">
+                    <span class="tag">Day 5 · JavaScript</span>
+                    <h3>Functions, Arrays and DOM</h3>
+                    <p>Practise JavaScript functions, array methods and changing webpage content through the DOM.</p>
+                    <a class="button" href="./javascript-practice/functions-arrays-dom/">Open Practice</a>
+                </article>
 
-        <div class="project">
-            <h2>P2 - Portfolio Structure</h2>
-            <p>
-                Building a personal portfolio using semantic
-                HTML elements, lists, tables, forms and CSS.
+                <article class="card">
+                    <span class="tag">Day 6 · JavaScript</span>
+                    <h3>Events and Form Validation</h3>
+                    <p>Explore event listeners, form submission, user input checks and client-side validation.</p>
+                    <a class="button" href="./javascript-practice/events-and-form-validation/">Open Practice</a>
+                </article>
+
+                <article class="card">
+                    <span class="tag">Day 7 · Web Fundamentals</span>
+                    <h3>Web Architecture and Backend</h3>
+                    <p>Understand client-server communication, XML, JSON, HTTP methods, APIs, MVC, middleware and technology stacks.</p>
+                    <a class="button" href="./javascript-practice/web-architecture-and-backend/">Open Practice</a>
+                </article>
+
+                <article class="card">
+                    <span class="tag">Day 8 · Node.js</span>
+                    <h3>Node.js Backend Basics</h3>
+                    <p>Learn to run JavaScript with Node.js, use npm, create reusable modules and work with built-in modules and files.</p>
+                    <a class="button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice/nodejs-backend-basics">View Files</a>
+                    <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/blob/main/javascript-practice/nodejs-backend-basics/README.md">Read Instructions</a>
+                </article>
+            </div>
+
+            <div class="note" style="margin-top: 22px;">
+                <p><strong>Note:</strong> Browser-based exercises can be opened from this website. Node.js programs require Node.js and must be run in a local terminal; GitHub Pages does not execute backend code.</p>
+            </div>
+
+            <p style="margin-top: 20px;">
+                <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice">Browse all JavaScript Practice files on GitHub</a>
+                <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/journal">View Learning Journals</a>
             </p>
+        </section>
 
-            <a href="./Portfolio-structure/">
-                View P2 Project
-            </a>
-        </div>
+        <section id="projects">
+            <h2 class="section-heading">My Projects</h2>
+            <p class="section-intro">Assignments and projects completed as part of my full-stack learning journey.</p>
 
+            <div class="card-grid">
+                <article class="card">
+                    <span class="tag">P1 · Environment Setup</span>
+                    <h3>Environment Setup</h3>
+                    <p>Development tools, Git and GitHub configuration, repository creation and a first Hello World webpage.</p>
+                    <a class="button" href="./Environment-setup/">View P1 Project</a>
+                </article>
+
+                <article class="card">
+                    <span class="tag">P2 · HTML and CSS</span>
+                    <h3>Portfolio Structure</h3>
+                    <p>A personal portfolio using semantic HTML, lists, tables, forms and CSS.</p>
+                    <a class="button" href="./Portfolio-structure/">View P2 Project</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="learning-path">
+            <h2 class="section-heading">Learning Path</h2>
+            <p class="section-intro">The technologies and concepts I am learning progressively.</p>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Frontend Development</h3>
+                    <p>HTML, CSS, responsive design, JavaScript, DOM manipulation, events and form validation.</p>
+                </article>
+                <article class="card">
+                    <h3>Backend Development</h3>
+                    <p>Node.js, npm, modules, web servers, backend services, APIs and Express.js.</p>
+                </article>
+                <article class="card">
+                    <h3>Frameworks and Database</h3>
+                    <p>Angular, React.js and MongoDB as part of the wider full-stack learning roadmap.</p>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>
         <p>© 2026 Pradeep S</p>
         <p>Learning | Building | Improving</p>
+        <p><a href="#top" style="color: #ffffff;">Back to top ↑</a></p>
     </footer>
-
 </body>
 </html>
