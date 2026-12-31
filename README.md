@@ -20,7 +20,8 @@ full-stack-technologies/
 ├── javascript-practice/
 │   ├── functions-arrays-dom/
 │   ├── events-and-form-validation/
-│   └── web-architecture-and-backend/
+│   ├── web-architecture-and-backend/
+│   └── nodejs-backend-basics/
 ├── journal/
 ├── projects/
 ├── index.html
@@ -38,6 +39,7 @@ full-stack-technologies/
 | 5 | JavaScript Functions, Array Methods and DOM Manipulation |
 | 6 | JavaScript Events and Form Validation |
 | 7 | Web Architecture, Web Servers and Backend Fundamentals |
+| 8 | Introduction to Node.js and Backend Development |
 
 See the [journal folder](./journal/) for detailed learning records.
 
@@ -47,7 +49,7 @@ HTML5 · CSS3 · JavaScript · Node.js · Express.js · Angular · React.js · M
 
 ## Practical work
 
-Each practical folder includes the source files needed to explore a concept. Open the folder's `index.html` in a browser to run its frontend exercise. Refer to the matching journal for topics, testing steps and learning outcomes.
+Each practical folder includes the source files needed to explore a concept. Open the folder's `index.html` in a browser to run its frontend exercise. For Node.js exercises, follow the run commands in the folder's README. Refer to the matching journal for topics, testing steps and learning outcomes.
 
 ## Portfolio
 
