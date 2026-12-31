@@ -1,4 +1,4 @@
- 📚 Full Stack Technology – Learning Journal
+# Full Stack Technology – Learning Journal
 
 ## About This Journal
 
@@ -27,6 +27,7 @@ This folder contains daily learning records, practical assignments, project docu
 | Day 5 | [JavaScript Functions, Array Methods and DOM](./day-5-javascript-functions-dom.md) |
 | Day 6 | [JavaScript Events and Form Validation](./day-6-javascript-events-and-form-validation.md) |
 | Day 7 | [Web Architecture, Web Servers and Backend Fundamentals](./day-7-web-architecture-servers-and-backend.md) |
+| Day 8 | [Introduction to Node.js and Backend Development](./day-8-nodejs-and-backend-development.md) |
 
 ## Technologies and Tools
 
