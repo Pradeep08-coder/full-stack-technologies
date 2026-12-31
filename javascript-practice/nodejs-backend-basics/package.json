@@ -1,0 +1,19 @@
+{
+  "name": "nodejs-backend-basics",
+  "version": "1.0.0",
+  "description": "Day 8 practice: Node.js fundamentals, modules and file operations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "hello": "node exercises/hello-world.js",
+    "builtins": "node exercises/built-in-modules.js",
+    "file": "node exercises/file-system.js"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "javascript",
+    "learning"
+  ],
+  "license": "MIT"
+}
