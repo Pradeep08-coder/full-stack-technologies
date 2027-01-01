@@ -28,6 +28,7 @@ This folder contains daily learning records, practical assignments, project docu
 | Day 6 | [JavaScript Events and Form Validation](./day-6-javascript-events-and-form-validation.md) |
 | Day 7 | [Web Architecture, Web Servers and Backend Fundamentals](./day-7-web-architecture-servers-and-backend.md) |
 | Day 8 | [Introduction to Node.js and Backend Development](./day-8-nodejs-and-backend-development.md) |
+| Day 9 | [Building a Basic Web Server Using Node.js](./day-9-nodejs-http-server.md) |
 
 ## Technologies and Tools
 
