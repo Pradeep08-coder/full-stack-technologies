@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-http-server-practice",
+  "version": "1.0.0",
+  "description": "Day 9 practice: create a basic HTTP server with Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "basic": "node exercises/basic-server.js",
+    "request": "node exercises/request-response.js",
+    "routing": "node exercises/routing.js",
+    "json": "node exercises/json-response.js"
+  },
+  "keywords": ["nodejs", "http", "server", "backend", "learning"],
+  "license": "MIT"
+}
