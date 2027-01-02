@@ -6,186 +6,37 @@
     <meta name="description" content="Pradeep S's full-stack technology learning portfolio, JavaScript practice exercises, and projects.">
     <title>Pradeep S | Full Stack Technologies</title>
     <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            background: #f3f6fb;
-            color: #243044;
-        }
-
-        header {
-            padding: 58px 20px 48px;
-            text-align: center;
-            color: #ffffff;
-            background: linear-gradient(135deg, #173b67, #245486);
-        }
-
-        header h1 {
-            margin: 0 0 8px;
-            font-size: clamp(2rem, 5vw, 3rem);
-        }
-
-        header p {
-            margin: 6px 0;
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 10px 24px;
-            padding: 13px 16px;
-            background: #ffffff;
-            box-shadow: 0 2px 10px #15223812;
-        }
-
-        nav a {
-            color: #173b67;
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            color: #2876bd;
-            text-decoration: underline;
-        }
-
-        main {
-            width: min(1100px, 92%);
-            margin: 34px auto 50px;
-        }
-
-        section {
-            margin: 0 0 42px;
-        }
-
-        .section-heading {
-            margin-bottom: 8px;
-            color: #173b67;
-            font-size: 1.8rem;
-        }
-
-        .section-intro {
-            margin-top: 0;
-            color: #526176;
-        }
-
-        .card-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-            gap: 18px;
-            margin-top: 20px;
-        }
-
-        .card {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            padding: 23px;
-            border: 1px solid #e1e8f0;
-            border-radius: 12px;
-            background: #ffffff;
-            box-shadow: 0 4px 14px #1522380d;
-        }
-
-        .card h3 {
-            margin: 0 0 8px;
-            color: #173b67;
-        }
-
-        .card p {
-            flex: 1;
-            margin: 0 0 18px;
-            color: #526176;
-        }
-
-        .tag {
-            display: inline-block;
-            margin-bottom: 12px;
-            padding: 4px 10px;
-            border-radius: 20px;
-            background: #eaf2fb;
-            color: #245486;
-            font-size: 0.78rem;
-            font-weight: 700;
-        }
-
-        .button {
-            display: inline-block;
-            padding: 10px 16px;
-            border-radius: 6px;
-            background: #245486;
-            color: #ffffff;
-            font-weight: 700;
-            text-decoration: none;
-        }
-
-        .button:hover {
-            background: #173b67;
-        }
-
-        .outline-button {
-            border: 1px solid #245486;
-            background: #ffffff;
-            color: #245486;
-        }
-
-        .outline-button:hover {
-            background: #eaf2fb;
-            color: #173b67;
-        }
-
-        .note {
-            padding: 18px 20px;
-            border-left: 4px solid #3978b8;
-            border-radius: 7px;
-            background: #eaf2fb;
-        }
-
-        .note p {
-            margin: 0;
-        }
-
-        footer {
-            padding: 24px 16px;
-            text-align: center;
-            background: #173b67;
-            color: #ffffff;
-        }
-
-        footer p {
-            margin: 5px 0;
-        }
-
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; background: #f3f6fb; color: #243044; }
+        header { padding: 58px 20px 48px; text-align: center; color: #fff; background: linear-gradient(135deg, #173b67, #245486); }
+        header h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); }
+        header p { margin: 6px 0; }
+        nav { position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 24px; padding: 13px 16px; background: #fff; box-shadow: 0 2px 10px #15223812; }
+        nav a { color: #173b67; font-weight: 700; text-decoration: none; }
+        nav a:hover { color: #2876bd; text-decoration: underline; }
+        main { width: min(1100px, 92%); margin: 34px auto 50px; }
+        section { margin: 0 0 42px; }
+        .section-heading { margin-bottom: 8px; color: #173b67; font-size: 1.8rem; }
+        .section-intro { margin-top: 0; color: #526176; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 18px; margin-top: 20px; }
+        .card { display: flex; flex-direction: column; align-items: flex-start; padding: 23px; border: 1px solid #e1e8f0; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px #1522380d; }
+        .card h3 { margin: 0 0 8px; color: #173b67; }
+        .card p { flex: 1; margin: 0 0 18px; color: #526176; }
+        .tag { display: inline-block; margin-bottom: 12px; padding: 4px 10px; border-radius: 20px; background: #eaf2fb; color: #245486; font-size: .78rem; font-weight: 700; }
+        .button { display: inline-block; margin: 3px 5px 3px 0; padding: 10px 16px; border-radius: 6px; background: #245486; color: #fff; font-weight: 700; text-decoration: none; }
+        .button:hover { background: #173b67; }
+        .outline-button { border: 1px solid #245486; background: #fff; color: #245486; }
+        .outline-button:hover { background: #eaf2fb; color: #173b67; }
+        .note { padding: 18px 20px; border-left: 4px solid #3978b8; border-radius: 7px; background: #eaf2fb; }
+        .note p { margin: 0; }
+        footer { padding: 24px 16px; text-align: center; background: #173b67; color: #fff; }
+        footer p { margin: 5px 0; }
         @media (max-width: 600px) {
-            header {
-                padding: 42px 16px 35px;
-            }
-
-            nav {
-                gap: 8px 15px;
-            }
-
-            main {
-                width: min(100% - 28px, 1100px);
-                margin-top: 25px;
-            }
-
-            .card {
-                padding: 19px;
-            }
+            header { padding: 42px 16px 35px; }
+            nav { gap: 8px 15px; }
+            main { width: min(100% - 28px, 1100px); margin-top: 25px; }
+            .card { padding: 19px; }
         }
     </style>
 </head>
@@ -206,10 +57,7 @@
     <main>
         <section id="javascript-practice">
             <h2 class="section-heading">JavaScript Practice Hub</h2>
-            <p class="section-intro">
-                A central place to explore my JavaScript exercises, browser-based demonstrations,
-                Node.js programs and daily practice materials.
-            </p>
+            <p class="section-intro">A central place to explore JavaScript exercises, browser demonstrations, Node.js programs and daily practice materials.</p>
 
             <div class="card-grid">
                 <article class="card">
@@ -218,21 +66,18 @@
                     <p>Practise JavaScript functions, array methods and changing webpage content through the DOM.</p>
                     <a class="button" href="./javascript-practice/functions-arrays-dom/">Open Practice</a>
                 </article>
-
                 <article class="card">
                     <span class="tag">Day 6 · JavaScript</span>
                     <h3>Events and Form Validation</h3>
                     <p>Explore event listeners, form submission, user input checks and client-side validation.</p>
                     <a class="button" href="./javascript-practice/events-and-form-validation/">Open Practice</a>
                 </article>
-
                 <article class="card">
                     <span class="tag">Day 7 · Web Fundamentals</span>
                     <h3>Web Architecture and Backend</h3>
                     <p>Understand client-server communication, XML, JSON, HTTP methods, APIs, MVC, middleware and technology stacks.</p>
                     <a class="button" href="./javascript-practice/web-architecture-and-backend/">Open Practice</a>
                 </article>
-
                 <article class="card">
                     <span class="tag">Day 8 · Node.js</span>
                     <h3>Node.js Backend Basics</h3>
@@ -240,7 +85,6 @@
                     <a class="button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice/nodejs-backend-basics">View Files</a>
                     <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/blob/main/javascript-practice/nodejs-backend-basics/README.md">Read Instructions</a>
                 </article>
-
                 <article class="card">
                     <span class="tag">Day 9 · Node.js</span>
                     <h3>Building a Node.js HTTP Server</h3>
@@ -248,12 +92,18 @@
                     <a class="button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice/nodejs-http-server">View Files</a>
                     <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/blob/main/journal/day-9-nodejs-http-server.md">Read Journal</a>
                 </article>
+                <article class="card">
+                    <span class="tag">Day 10 · Backend Fundamentals</span>
+                    <h3>Web Servers and Backend Services</h3>
+                    <p>Explore client-server architecture, HTTP methods, status codes, backend responsibilities and JSON APIs with Node.js.</p>
+                    <a class="button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice/webserver-and-backend-services">View Files</a>
+                    <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/blob/main/journal/day-10-web-servers-and-backend-services.md">Read Journal</a>
+                </article>
             </div>
 
             <div class="note" style="margin-top: 22px;">
                 <p><strong>Note:</strong> Browser-based exercises can be opened from this website. Node.js programs require Node.js and must be run in a local terminal; GitHub Pages does not execute backend code.</p>
             </div>
-
             <p style="margin-top: 20px;">
                 <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/javascript-practice">Browse all JavaScript Practice files on GitHub</a>
                 <a class="button outline-button" href="https://github.com/Pradeep08-coder/full-stack-technologies/tree/main/journal">View Learning Journals</a>
@@ -263,7 +113,6 @@
         <section id="projects">
             <h2 class="section-heading">My Projects</h2>
             <p class="section-intro">Assignments and projects completed as part of my full-stack learning journey.</p>
-
             <div class="card-grid">
                 <article class="card">
                     <span class="tag">P1 · Environment Setup</span>
@@ -271,7 +120,6 @@
                     <p>Development tools, Git and GitHub configuration, repository creation and a first Hello World webpage.</p>
                     <a class="button" href="./Environment-setup/">View P1 Project</a>
                 </article>
-
                 <article class="card">
                     <span class="tag">P2 · HTML and CSS</span>
                     <h3>Portfolio Structure</h3>
@@ -302,9 +150,9 @@
     </main>
 
     <footer>
-        <p>© 2026 Pradeep S</p>
+        <p>© 2027 Pradeep S</p>
         <p>Learning | Building | Improving</p>
-        <p><a href="#top" style="color: #ffffff;">Back to top ↑</a></p>
+        <p><a href="#top" style="color: #fff;">Back to top ↑</a></p>
     </footer>
 </body>
 </html>
