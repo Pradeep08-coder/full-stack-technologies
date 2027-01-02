@@ -1,0 +1,16 @@
+{
+  "name": "webserver-and-backend-services",
+  "version": "1.0.0",
+  "description": "Day 10 practical exercises on web servers and backend services using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "request-response": "node exercises/request-response.js",
+    "http-methods": "node exercises/http-methods.js",
+    "status-codes": "node exercises/status-codes.js",
+    "json-api": "node exercises/json-api.js",
+    "backend-workflow": "node exercises/backend-workflow.js"
+  },
+  "keywords": ["nodejs", "web-server", "backend", "http", "api"],
+  "license": "ISC"
+}
