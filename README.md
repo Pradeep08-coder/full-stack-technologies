@@ -6,7 +6,7 @@ A hands-on learning repository documenting my step-by-step journey from web deve
 
 - **Environment setup:** development tools, Git, GitHub, Node.js and database setup.
 - **Frontend development:** HTML structure, CSS styling, responsive design and JavaScript fundamentals.
-- **JavaScript practice:** functions, arrays, objects, DOM manipulation, events, form validation and browser-based exercises.
+- **JavaScript practice:** functions, arrays, objects, DOM manipulation, events and form validation.
 - **Web architecture:** browser and client-server communication, web servers, backend services, XML, JSON, APIs, MVC and middleware.
 - **Full-stack technologies:** Node.js, Express.js, Angular, React and MongoDB.
 - **Projects and documentation:** practical applications, learning outcomes and daily journals.
@@ -22,7 +22,8 @@ full-stack-technologies/
 │   ├── events-and-form-validation/
 │   ├── web-architecture-and-backend/
 │   ├── nodejs-backend-basics/
-│   └── nodejs-http-server/
+│   ├── nodejs-http-server/
+│   └── webserver-and-backend-services/
 ├── journal/
 ├── projects/
 ├── index.html
@@ -35,13 +36,14 @@ full-stack-technologies/
 |---|---|
 | 1 | How the Web Works |
 | 2 | Portfolio Structure in Semantic HTML |
-| 3 | JavaScript Fundamentals and DOM |
+| 3 | JavaScript Fundamentals |
 | 4 | CSS Styling and Responsive Web Design |
 | 5 | JavaScript Functions, Array Methods and DOM Manipulation |
 | 6 | JavaScript Events and Form Validation |
 | 7 | Web Architecture, Web Servers and Backend Fundamentals |
 | 8 | Introduction to Node.js and Backend Development |
 | 9 | Building a Basic Web Server Using Node.js |
+| 10 | Web Servers and Backend Services |
 
 See the [journal folder](./journal/) for detailed learning records.
 
@@ -51,7 +53,7 @@ HTML5 · CSS3 · JavaScript · Node.js · Express.js · Angular · React.js · M
 
 ## Practical work
 
-Each practical folder includes the source files needed to explore a concept. Open the folder's `index.html` in a browser to run its frontend exercise. For Node.js exercises, follow the run commands in the folder's README. Day 9 demonstrates a local HTTP server using Node.js. Refer to the matching journal for topics, testing steps and learning outcomes.
+Each practical folder includes source files and instructions. Open browser-based exercises in a browser. For Node.js exercises, use the commands in the folder README. The Day 10 activity demonstrates web server and backend concepts using Node.js's built-in HTTP module.
 
 ## Portfolio
 
